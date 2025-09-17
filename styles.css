@@ -1,0 +1,123 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body {
+    font-family: Arial, sans-serif;
+    background-color: #d5d5d5;
+}
+
+.header {
+    margin: 0;
+    padding: 0;
+    background: rgb(13,33,62);
+    color: white;
+    width: 100vw;
+    height: 5em;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+
+menu a {
+    text-decoration: none;
+}
+
+.header ul:hover {
+    color: gray;
+    cursor: pointer;
+}
+.home {
+    color: gray;
+}
+
+.div1{
+    position: relative;
+    width: 100vw;
+    height: 100vh;
+    background: url('images/backgroundpage.jpg') no-repeat center center/cover;
+}
+
+.login {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+.login:hover {
+    .loginSvg {
+        fill: gray;
+    }
+    cursor: pointer;
+    color: gray;
+}
+.loginText {
+    margin-left: 0.5em;
+}
+.loginSvg{
+    fill: white;
+}
+.loginDiv {
+    position: absolute;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    border-radius: 20px;
+    top: 20vh;
+    left: 50%;
+    transform: translate(-50%, 0%);
+    min-width: 30vw;
+    min-height: 60vh;
+    background-color: rgba(14, 45, 91, 0.77);
+
+}
+
+.loginDiv h1 {
+    color: white;
+}
+.loginDiv input {
+    width: 80%;
+    height: 2em;
+    margin: 1em;
+    padding: 1em;
+    border-radius: 10px;
+    border: rgba(255, 255, 255, 0.826) 1px solid;;
+    background:rgba(14, 45, 91, 0.77)
+}
+.loginDiv a {
+    text-decoration: none;
+    display: inline-block;
+    color: white;
+    cursor: pointer;
+    margin: 1.5em;
+}
+.loginDiv button {
+    padding: 1em;
+    margin: 1em;
+    border-radius: 10px;
+    border: none;
+    background-color: white;
+    text-align: center;
+    height: 4em;
+    width: 50%;
+}
+.loginDiv button:hover {
+    background-color: rgb(251, 187, 12);
+    color: black;
+    cursor: pointer;
+    transition: 0.25s ease;
+}
+
+.div1 {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 2px solid red;
+}
+.homePng {
+    width: 35%;
+}
